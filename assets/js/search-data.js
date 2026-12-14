@@ -37,7 +37,7 @@ ninja.data = [{
           title: 'Research visit',
           description: "",
           section: "Events",handler: () => {
-              window.location.href = "/events/2027-01-025-Saclay/";
+              window.location.href = "/events/2027-01-25-Saclay/";
             },},{id: "news-i-started-my-3-year-esprit-project-ergodic-theory-in-categorical-probability-funded-by-fwf",
           title: 'I started my 3-year ESPRIT project, Ergodic Theory in Categorical Probability, funded by...',
           description: "",
