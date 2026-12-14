@@ -262,6 +262,22 @@ cv:
         summary: Resource theories offer an abstract framework for comparing resources for all kinds of tasks. We provide a general theory for quantifying the cost and yield of a resource, generalizing a plethora of known constructions.
 
     Selected Presentations:
+      - name: "Ergodic Theore, categorically"
+        summary: "[Topos Institute Colloquium](https://topos.institute/events/topos-colloquium/)"
+        location: online
+        date: "2025-12-03"
+        highlights:
+          - Invited talk
+          - "Youtube recording: [youtube.com/watch?v=VJML3Ok2TYE](https://www.youtube.com/watch?v=VJML3Ok2TYE)"
+          - "[Slides](https://topos.institute/events/topos-colloquium/slides/2026-12-03.pdf)"
+          
+      - name: "Ergodic Theore, categorically"
+        summary: "[ItaCa Fest 2026](https://progetto-itaca.github.io/fests/fest26.html#nov)"
+        location: online
+        date: "2025-11-17"
+        highlights:
+          - Invited talk
+
       - name: "Introduction to categorical probability"
         summary: "[A 4-lecture mini-course at the Perimeter Institute](https://events.perimeterinstitute.ca/category/92/)"
         location: Waterloo, ON, Canada
